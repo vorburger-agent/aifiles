@@ -25,6 +25,8 @@ description: Java coding, testing, and logging conventions.
 - Use Google Truth instead of JUnit's own (or any other) assertions, where possible.
   For testing that exceptions are thrown, use `org.junit.jupiter.api.Assertions.assertThrows` because Google Truth doesn't have an equivalent.
 - Always annotate methods (whether `static` or not) with `@VisibleForTesting` (`com.google.common.annotations.VisibleForTesting`) whenever they are not marked `private` (e.g. package-private) so that they can be tested.
+- Before writing a test double, fake, custom `Clock`, JUnit extension, or test builder, search existing `**/testlib/**` packages first and reuse or extend what already exists.
+- Never duplicate an anonymous subclass or non-trivial test helper across 2 or more test classes; extract it into the appropriate `**/testlib/**` package as a named class with a co-located `*Test.java` (see the `code-reuse` skill).
 - Refer to the `testing` skill for how to execute the tests for the project.
 
 ## Structure

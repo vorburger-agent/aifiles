@@ -4,6 +4,7 @@ These are the skills available to AI agents in this project.
 
 - [Abbreviations](abbreviations.md): Explains abbreviations used in this project, such as MCP.
 - [Bash Conventions](bash-conventions.md): Style and preferences for Bash scripts.
+- [Code Reuse](code-reuse.md): Prevents copy-pasted helpers, test doubles, and duplicated logic across files while avoiding premature abstraction. Use whenever writing or refactoring production code or tests across multiple files.
 - [Dependency Management](dependency-management.md): Procedures and requirements for adding new external dependencies.
 - [File Naming Conventions](file-naming-conventions.md): Conventions for naming files within the project.
 - [Git Commit Messages](git-commit-messages.md): Guidelines for Michael Vorburger's personal Git commit style.

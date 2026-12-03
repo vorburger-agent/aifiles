@@ -17,6 +17,7 @@ nav = [
     { "Overview" = "skills/index.md" },
     { "Abbreviations" = "skills/abbreviations.md" },
     { "Bash Conventions" = "skills/bash-conventions.md" },
+    { "Code Reuse" = "skills/code-reuse.md" },
     { "Dependency Management" = "skills/dependency-management.md" },
     { "File Naming Conventions" = "skills/file-naming-conventions.md" },
     { "Git Commit Messages" = "skills/git-commit-messages.md" },
