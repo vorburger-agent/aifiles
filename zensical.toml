@@ -23,6 +23,7 @@ nav = [
     { "Git Commit Messages" = "skills/git-commit-messages.md" },
     { "Git Repositories" = "skills/git-repositories.md" },
     { "Git Workflow" = "skills/git-workflow.md" },
+    { "GitHub Agent" = "skills/github-agent.md" },
     { "Install Nix" = "skills/install-nix.md" },
     { "Java Conventions" = "skills/java-conventions.md" },
     { "Markdown Conventions" = "skills/markdown-conventions.md" },

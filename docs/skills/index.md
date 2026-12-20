@@ -10,6 +10,7 @@ These are the skills available to AI agents in this project.
 - [Git Commit Messages](git-commit-messages.md): Guidelines for Michael Vorburger's personal Git commit style.
 - [Git Repositories](git-repositories.md): List of key Git repositories used in this project.
 - [Git Workflow](git-workflow.md): Guidelines for Michael Vorburger's preferred Git workflow.
+- [GitHub Agent](github-agent.md): Check @vorburger-agent upstream AI/automation policies (vorburger-agent/vorburger-agent/policies.yaml), enforce repository contribution rules and human confirmation, and handle GitHub MCP PAT errors before posting on GitHub or preparing commits/PRs for any repository.
 - [Install Nix](install-nix.md): Install Nix package manager on the system
 - [Java Conventions](java-conventions.md): Java coding, testing, and logging conventions.
 - [Markdown Conventions](markdown-conventions.md): Conventions for Markdown files in this repository.
