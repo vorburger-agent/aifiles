@@ -10,6 +10,7 @@ Follow these rules whenever using the `github` MCP server or preparing commits, 
 ## Identity & Tooling
 
 - Always use the `github` MCP server (authenticated as `@vorburger-agent`) for GitHub operations.
+- Whenever pushing Git branches as `@vorburger-agent` (whether to `@vorburger-agent`'s own repos like `vorburger-agent/vorburger-agent`, or to a `vorburger-agent/<repo>` fork when contributing to any upstream or `vorburger/*` repository), edit locally and push over HTTPS (`git push https://github.com/vorburger-agent/<repo>.git <branch>`) instead of using MCP `create_or_update_file`; the path-scoped `git-credential-github-agent` helper authenticates automatically from `/run/secrets/github-mcp-pat` while keeping `@vorburger`'s YubiKey-protected SSH setup untouched.
 - Never ask the user to run `gh auth login`; the `gh` CLI is intentionally removed.
 - Always obtain explicit user confirmation before calling any write tool on GitHub (creating or editing issues, comments, reviews, pull requests, discussions, or repository files).
 
