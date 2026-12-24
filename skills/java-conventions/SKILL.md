@@ -24,7 +24,7 @@ description: Java coding, testing, and logging conventions.
   Do use `test` prefixes on projects with older JUnit versions which still required this.
 - Use Google Truth instead of JUnit's own (or any other) assertions, where possible.
   For testing that exceptions are thrown, use `org.junit.jupiter.api.Assertions.assertThrows` because Google Truth doesn't have an equivalent.
-- Always annotate methods (whether `static` or not) with `@VisibleForTesting` (`com.google.common.annotations.VisibleForTesting`) whenever they are not marked `private` (e.g. package-private) so that they can be tested.
+- Always annotate methods or constructors (whether `static` or not) with `@VisibleForTesting` (`com.google.common.annotations.VisibleForTesting`) whenever they are widened beyond `private` (e.g. package-private) so that they can be tested. **Never** add `@VisibleForTesting` setters, make dependency fields non-`final`, or use static global mutators solely to inject test doubles — use constructor injection instead.
 - Before writing a test double, fake, custom `Clock`, JUnit extension, or test builder, search existing `**/testlib/**` packages first and reuse or extend what already exists.
 - Never duplicate an anonymous subclass or non-trivial test helper across 2 or more test classes; extract it into the appropriate `**/testlib/**` package as a named class with a co-located `*Test.java` (see the `code-reuse` skill).
 - Refer to the `testing` skill for how to execute the tests for the project.
@@ -32,6 +32,7 @@ description: Java coding, testing, and logging conventions.
 ## Structure
 
 - Name unused variables `_` instead of `unused`
+- Make collaborator/dependency fields `private final` and inject them via constructors (one canonical constructor accepting all dependencies, plus delegating convenience/default constructor(s) supplying defaults where appropriate) rather than instantiating mutable defaults inline with setters.
 - Use `var` for local variable declarations where the type is obvious from the right-hand side
 - Every new package must contain a package-info.java file with a package description and @NullMarked.
 - Class naming: only use Guava-style plural `-s` names (`Strings`, `Lists`, `Threads`, `AutoCloseables`) for utility classes containing static helpers for instances of a countable noun type. Do not pluralize proper nouns, singleton integrations, or subsystem facades (`Sentry`, `Micrometer`, `Logging` — not `Sentrys`).
